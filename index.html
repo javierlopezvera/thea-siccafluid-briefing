@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#063b68">
+<meta name="description" content="Mini briefing estratégico sobre Siccafluid: análisis de categoría, oportunidades de comunicación y aplicación de habilidades.">
+<title>Siccafluid | Strategic Mini-Briefing — Javier López Vera</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#073b66;--blue:#087db5;--cyan:#31b9c9;--aqua:#e8f7f8;--ink:#183247;--muted:#607586;--line:#dce8ee;--paper:#f7fbfc;--white:#fff;--gold:#e7ad55;--shadow:0 18px 55px rgba(7,59,102,.10)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",sans-serif;line-height:1.6}a{color:inherit}.wrap{width:min(1120px,calc(100% - 44px));margin:auto}
+.topbar{height:74px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid rgba(255,255,255,.18);position:absolute;z-index:5;left:0;right:0;color:white}.brand{display:flex;align-items:center;gap:12px;font-family:Manrope,sans-serif;font-weight:800;letter-spacing:.02em}.brandmark{width:35px;height:35px;border:1px solid rgba(255,255,255,.7);border-radius:50%;display:grid;place-items:center;font-size:12px;letter-spacing:-.08em}.brand small{display:block;font:500 9px "DM Sans";letter-spacing:.19em;opacity:.72}.toplinks{display:flex;gap:25px;font-size:12px;font-weight:600}.toplinks a{text-decoration:none;opacity:.82}.toplinks a:hover{opacity:1}
+.hero{background:radial-gradient(circle at 82% 18%,rgba(49,185,201,.32),transparent 30%),linear-gradient(125deg,#052e54 0%,#07527e 58%,#087e9d 100%);color:white;min-height:590px;padding:145px 0 78px;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;width:480px;height:480px;border:1px solid rgba(255,255,255,.12);border-radius:50%;right:-120px;bottom:-260px;box-shadow:0 0 0 45px rgba(255,255,255,.025),0 0 0 95px rgba(255,255,255,.02)}.eyebrow{font-size:10px;letter-spacing:.22em;text-transform:uppercase;font-weight:700;color:#9be5e8}.hero-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:65px;align-items:center;position:relative;z-index:1}.hero h1{font:800 clamp(44px,6.6vw,78px)/1.02 Manrope,sans-serif;letter-spacing:-.065em;margin:19px 0 22px;max-width:730px}.hero h1 span{color:#8ce0e3}.hero .lead{font-size:17px;max-width:620px;color:rgba(255,255,255,.84);line-height:1.7}.hero-meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:30px}.pill{border:1px solid rgba(255,255,255,.25);border-radius:50px;padding:8px 13px;font-size:11px;color:rgba(255,255,255,.88)}.hero-card{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.22);backdrop-filter:blur(8px);padding:26px;border-radius:20px;max-width:300px;justify-self:end}.hero-card .label{font-size:9px;letter-spacing:.18em;color:#9be5e8;text-transform:uppercase;font-weight:700}.hero-card strong{display:block;font:700 22px Manrope;line-height:1.2;margin:13px 0}.hero-card p{font-size:12px;color:rgba(255,255,255,.72);margin:0}.hero-card .orb{width:66px;height:66px;border-radius:50%;background:linear-gradient(135deg,#a4eef0,#25a9c1);margin-bottom:20px;display:grid;place-items:center;color:#06436c;font:800 21px Manrope}
+.section{padding:86px 0}.section.white{background:white}.section-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:38px}.kicker{color:var(--blue);font-size:10px;letter-spacing:.2em;text-transform:uppercase;font-weight:700}.section h2{font:800 clamp(29px,4vw,43px)/1.12 Manrope;letter-spacing:-.045em;color:var(--navy);margin:9px 0 0}.section-intro{max-width:420px;color:var(--muted);font-size:13px;margin:0}
+.product-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.product-card{background:white;border:1px solid var(--line);border-radius:17px;padding:25px;box-shadow:var(--shadow)}.product-card h3{font:700 18px Manrope;color:var(--navy);margin:0 0 8px}.product-card p{font-size:13px;color:var(--muted);margin:0}.facts{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:20px}.fact{background:#f2f8fa;border-radius:11px;padding:13px}.fact b{display:block;font:700 15px Manrope;color:var(--navy)}.fact span{font-size:10px;color:var(--muted)}
+.callout{border-left:3px solid var(--cyan);background:var(--aqua);padding:19px 22px;border-radius:0 12px 12px 0;margin-top:20px;font-size:13px;color:#24556b}.callout b{color:var(--navy)}
+.hypothesis{background:linear-gradient(120deg,#eaf8f9,#f4fbfc);border:1px solid #d5eef0;padding:27px 30px;border-radius:18px;font:600 17px/1.6 Manrope;color:var(--navy)}
+.process{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;counter-reset:step}.step{background:white;border:1px solid var(--line);border-radius:15px;padding:20px 17px;min-height:220px;position:relative;transition:.2s}.step:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#9bdde2}.step-no{width:31px;height:31px;border-radius:50%;background:var(--aqua);color:var(--blue);display:grid;place-items:center;font:800 12px Manrope;margin-bottom:18px}.step h3{font:700 15px Manrope;color:var(--navy);margin:0 0 9px}.step p{font-size:11px;color:var(--muted);margin:0}.step .deliver{display:block;border-top:1px solid var(--line);padding-top:12px;margin-top:14px;font-size:10px;color:var(--blue);font-weight:700}
+.skills{margin-top:42px}.skills-title{display:flex;align-items:center;gap:12px;margin-bottom:17px}.skills-title h3{font:700 18px Manrope;color:var(--navy);margin:0}.skills-title span{font-size:10px;color:var(--muted)}.skill-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.skill-card{background:white;border:1px solid var(--line);border-radius:15px;padding:20px}.skill-card .tag{font-size:9px;letter-spacing:.13em;text-transform:uppercase;color:var(--blue);font-weight:700}.skill-card h4{font:700 15px Manrope;margin:8px 0;color:var(--navy)}.skill-card p{font-size:11px;color:var(--muted);margin:0 0 13px}.skill-card .proof{border-top:1px solid var(--line);padding-top:11px;font-size:10px;color:#2b6678}.skill-card .proof b{color:var(--navy)}
+.questions{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.question{background:white;border:1px solid var(--line);border-radius:13px;padding:18px;display:flex;gap:13px}.qmark{font:800 17px Manrope;color:var(--cyan)}.question p{margin:0;font-size:12px;color:#466174}
+.action{background:var(--navy);color:white;border-radius:20px;padding:35px;display:grid;grid-template-columns:1fr .8fr;gap:35px;align-items:center}.action h3{font:800 25px Manrope;margin:0 0 10px}.action p{font-size:12px;color:rgba(255,255,255,.75);margin:0}.action-list{display:grid;gap:10px}.action-item{display:flex;gap:10px;font-size:11px;color:rgba(255,255,255,.85)}.tick{color:#7ee0df;font-weight:800}
+.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:22px}.metric{background:#f3f8fa;border-radius:13px;padding:17px}.metric b{display:block;color:var(--navy);font:700 13px Manrope}.metric span{font-size:10px;color:var(--muted)}
+.footer{background:#052e54;color:white;padding:35px 0}.footer-inner{display:flex;justify-content:space-between;align-items:center;gap:20px}.footer p{font-size:10px;color:rgba(255,255,255,.65);margin:4px 0}.footer a{color:#9be5e8;text-decoration:none}.disclaimer{font-size:10px;color:var(--muted);margin-top:25px;max-width:850px}.backtop{font-size:11px}
+@media(max-width:850px){.hero-grid{grid-template-columns:1fr;gap:35px}.hero-card{justify-self:start;max-width:100%}.process{grid-template-columns:repeat(2,1fr)}.step:last-child{grid-column:span 2}.skill-grid{grid-template-columns:1fr 1fr}.section-head{display:block}.section-intro{margin-top:15px}.action{grid-template-columns:1fr}.toplinks{gap:12px}.toplinks a:nth-child(2){display:none}}
+@media(max-width:560px){.wrap{width:min(100% - 30px,1120px)}.topbar{height:64px}.toplinks{display:none}.hero{padding:120px 0 60px;min-height:0}.hero h1{font-size:49px}.hero .lead{font-size:14px}.section{padding:62px 0}.product-grid,.questions,.skill-grid{grid-template-columns:1fr}.process{grid-template-columns:1fr}.step:last-child{grid-column:auto}.facts{grid-template-columns:1fr 1fr}.metrics{grid-template-columns:1fr}.action{padding:25px}.footer-inner{align-items:flex-start;flex-direction:column}}
+@media print{.topbar{position:absolute}.hero{min-height:0;padding:100px 0 45px}.section{padding:45px 0}.step,.skill-card,.product-card{break-inside:avoid}.footer{background:#052e54!important;print-color-adjust:exact}}
+</style>
+</head>
+<body>
+<header class="topbar wrap">
+  <div class="brand"><div class="brandmark">JL</div><div>JAVIER LÓPEZ VERA<small>CIENCIA · ESTRATEGIA · PERSONAS</small></div></div>
+  <nav class="toplinks"><a href="#product">Producto</a><a href="#approach">Enfoque</a><a href="#skills">Mis habilidades</a><a href="#measurement">Medición</a></nav>
+</header>
+
+<section class="hero">
+ <div class="wrap hero-grid">
+  <div>
+   <div class="eyebrow">Mini briefing estratégico · Oftalmología</div>
+   <h1>Del conocimiento<br>del producto al<br><span>valor para las personas.</span></h1>
+   <p class="lead">Una propuesta de análisis para explorar el posicionamiento de Siccafluid en ojo seco y convertir el conocimiento científico, la escucha del profesional sanitario y los datos de mercado en oportunidades de comunicación.</p>
+   <div class="hero-meta"><span class="pill">SICCAFLUID · Carbómero 974P</span><span class="pill">Marketing farmacéutico</span><span class="pill">España</span></div>
+  </div>
+  <aside class="hero-card">
+   <div class="orb">S+</div><div class="label">Punto de partida</div>
+   <strong>Comprender.<br>Conectar. Mejorar.</strong>
+   <p>Un ejercicio de pensamiento estratégico: partir de una pregunta de negocio, contrastarla con evidencia y proponer una acción medible.</p>
+  </aside>
+ </div>
+</section>
+
+<section class="section white" id="product">
+ <div class="wrap">
+  <div class="section-head"><div><div class="kicker">01 / El producto</div><h2>Primero, entender el producto.</h2></div><p class="section-intro">Antes de plantear mensajes, conviene tener clara la propuesta farmacéutica y regulatoria sobre la que se construye cualquier conversación.</p></div>
+  <div class="product-grid">
+   <article class="product-card">
+    <h3>Siccafluid 2,5 mg/g</h3>
+    <p>Gel oftálmico con carbómero 974P, en envases unidosis. La ficha de producto de Théa España recoge su uso para el tratamiento sintomático del síndrome del ojo seco.</p>
+    <div class="facts"><div class="fact"><b>Carbómero 974P</b><span>Principio activo</span></div><div class="fact"><b>2,5 mg/g</b><span>Concentración</span></div><div class="fact"><b>30 / 60</b><span>Unidosis por envase</span></div><div class="fact"><b>Sin conservantes</b><span>Característica declarada</span></div></div>
+   </article>
+   <article class="product-card">
+    <h3>Situación en España</h3>
+    <p>La información publicada por Laboratorios Théa España indica que es un medicamento sujeto a prescripción médica y reembolsable por el Sistema Nacional de Salud.</p>
+    <div class="facts"><div class="fact"><b>Medicamento</b><span>Categoría de producto</span></div><div class="fact"><b>Ojo seco</b><span>Área terapéutica</span></div><div class="fact"><b>Prescripción</b><span>Condición de dispensación</span></div><div class="fact"><b>Reembolsable</b><span>Según ficha española consultada</span></div></div>
+   </article>
+  </div>
+  <div class="callout"><b>Lectura estratégica:</b> el punto de partida no es afirmar que el gel o la unidosis sean superiores a otras alternativas. Es identificar para qué perfiles, necesidades o contextos de uso pueden ser relevantes y comprobarlo con profesionales, evidencia y datos.</div>
+ </div>
+</section>
+
+<section class="section" id="approach">
+ <div class="wrap">
+  <div class="section-head"><div><div class="kicker">02 / Hipótesis inicial</div><h2>La pregunta que guía el análisis.</h2></div></div>
+  <div class="hypothesis">En una categoría con diferentes tipos de lubricantes y presentaciones, puede ser útil entender en qué situaciones los profesionales consideran adecuado un gel en unidosis y qué atributos valoran al elegirlo. No asumiría que esos atributos constituyen una ventaja competitiva: los contrastaría con el equipo médico, ventas y los datos disponibles.</div>
+  <div style="margin-top:45px"><div class="kicker">03 / Plan de trabajo</div><h2 style="margin-bottom:25px">Cinco pasos para pasar del insight a la acción.</h2></div>
+  <div class="process">
+   <article class="step"><div class="step-no">01</div><h3>Mapear la categoría</h3><p>Identificar alternativas para ojo seco y compararlas por formulación, presentación, conservación y categoría regulatoria.</p><span class="deliver">RESULTADO · Mapa competitivo</span></article>
+   <article class="step"><div class="step-no">02</div><h3>Escuchar al mercado</h3><p>Explorar necesidades, preferencias, barreras de uso y criterios de elección de oftalmólogos, farmacéuticos y pacientes.</p><span class="deliver">RESULTADO · Conclusiones clave</span></article>
+   <article class="step"><div class="step-no">03</div><h3>Revisar el mensaje</h3><p>Analizar materiales actuales y preguntas frecuentes en campo; detectar dudas o conceptos que convenga explicar mejor.</p><span class="deliver">RESULTADO · Revisión de comunicación</span></article>
+   <article class="step"><div class="step-no">04</div><h3>Leer los datos</h3><p>Estudiar ventas y evolución por periodo o territorio, si están disponibles, para contextualizar los hallazgos cualitativos.</p><span class="deliver">RESULTADO · Hipótesis comerciales</span></article>
+   <article class="step"><div class="step-no">05</div><h3>Activar y aprender</h3><p>Valorar una herramienta formativa con Medical y Regulatory, recoger feedback del equipo comercial y medir resultados.</p><span class="deliver">RESULTADO · Acción y evaluación</span></article>
+  </div>
+ </div>
+</section>
+
+<section class="section white" id="skills">
+ <div class="wrap">
+  <div class="section-head"><div><div class="kicker">04 / Mi aportación</div><h2>Qué puedo aportar en cada parte.</h2></div><p class="section-intro">Mi perfil combina formación biomédica, análisis de información, comunicación científica y experiencia directa con clientes en entornos dinámicos.</p></div>
+  <div class="skill-grid">
+   <article class="skill-card"><div class="tag">01 · Scientific understanding</div><h4>Interpretar ciencia y evidencia</h4><p>Comprender formulación, indicación y contexto clínico; traducir información técnica sin perder precisión.</p><div class="proof"><b>Dónde lo desarrollé:</b> investigación en CAR-T en el Hospital Universitario Virgen del Rocío y Grado en Biomedicina.</div></article>
+   <article class="skill-card"><div class="tag">02 · Analytical thinking</div><h4>Ordenar información y detectar patrones</h4><p>Trabajar con datos, estructurar comparativas y convertir información dispersa en conclusiones útiles.</p><div class="proof"><b>Dónde lo desarrollé:</b> seguimiento de pacientes, análisis en Excel y trabajo académico de citometría de flujo.</div></article>
+   <article class="skill-card"><div class="tag">03 · Communication</div><h4>Comunicar con claridad</h4><p>Adaptar el nivel de detalle al interlocutor y explicar resultados científicos de forma comprensible.</p><div class="proof"><b>Dónde lo desarrollé:</b> presentación de resultados a hematólogos y contribución al póster SEHH 2026.</div></article>
+   <article class="skill-card"><div class="tag">04 · Customer insight</div><h4>Escuchar y entender necesidades</h4><p>Detectar preguntas, expectativas y fricciones en interacciones reales con personas.</p><div class="proof"><b>Dónde lo desarrollé:</b> atención a huéspedes internacionales en Minty Host, resolviendo incidencias y adaptando la comunicación.</div></article>
+   <article class="skill-card"><div class="tag">05 · Commercial initiative</div><h4>Orientación a resultados</h4><p>Tomar iniciativa, probar enfoques de venta y conectar la propuesta con lo que valora el cliente.</p><div class="proof"><b>Dónde lo desarrollé:</b> promoción y captación de clientes en Himara Watertaxi, Albania.</div></article>
+   <article class="skill-card"><div class="tag">06 · Adaptability & teamwork</div><h4>Colaborar y adaptarme</h4><p>Trabajar con perfiles distintos, aprender rápido y coordinar tareas en contextos multiculturales.</p><div class="proof"><b>Dónde lo desarrollé:</b> entorno hospitalario multidisciplinar, experiencia internacional y Máster en la UPF.</div></article>
+  </div>
+  <div class="callout"><b>Mi forma de contribuir:</b> aportar una mirada científica y analítica, pero sin perder de vista al profesional sanitario, al paciente y los objetivos comerciales. Y, sobre todo, contrastar las hipótesis con las personas y los datos adecuados.</div>
+ </div>
+</section>
+
+<section class="section" id="questions">
+ <div class="wrap">
+  <div class="section-head"><div><div class="kicker">05 / Preguntas para contrastar</div><h2>Qué necesitaría contrastar.</h2></div><p class="section-intro">Un buen briefing no presenta las hipótesis como conclusiones. Estas preguntas ayudarían a orientar el trabajo con los equipos internos.</p></div>
+  <div class="questions">
+   <div class="question"><div class="qmark">?</div><p>¿Qué perfiles de pacientes o situaciones clínicas llevan al profesional a preferir un gel frente a otras formulaciones?</p></div>
+   <div class="question"><div class="qmark">?</div><p>¿Qué atributos de Siccafluid se recuerdan y cuáles generan más preguntas durante la visita médica?</p></div>
+   <div class="question"><div class="qmark">?</div><p>¿Qué alternativas considera el profesional y qué criterios pesan realmente en su decisión?</p></div>
+   <div class="question"><div class="qmark">?</div><p>¿Qué datos internos permitirían distinguir un problema de conocimiento, acceso, disponibilidad o preferencia?</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="section white" id="action">
+ <div class="wrap">
+  <div class="section-head"><div><div class="kicker">06 / Propuesta de acción</div><h2>Una acción que exploraría.</h2></div></div>
+  <div class="action">
+   <div><h3>Una herramienta formativa, clara y útil.</h3><p>Con los equipos implicados, valoraría adaptar un material breve para profesionales sanitarios que explique la formulación, la presentación y el papel de Siccafluid en el abordaje del ojo seco, siempre dentro de la información autorizada y con revisión médico-regulatoria.</p></div>
+   <div class="action-list"><div class="action-item"><span class="tick">✓</span><span>Partir de dudas reales detectadas en el campo.</span></div><div class="action-item"><span class="tick">✓</span><span>Priorizar claridad, utilidad clínica y rigor científico.</span></div><div class="action-item"><span class="tick">✓</span><span>Validar contenido con Medical y Regulatory.</span></div><div class="action-item"><span class="tick">✓</span><span>Recoger feedback de delegados y profesionales.</span></div></div>
+  </div>
+ </div>
+</section>
+
+<section class="section" id="measurement">
+ <div class="wrap">
+  <div class="section-head"><div><div class="kicker">07 / Medición</div><h2>Cómo evaluaría el resultado.</h2></div><p class="section-intro">Combinaría indicadores de actividad, aprendizaje y negocio. La medición serviría para aprender y ajustar, no para atribuir automáticamente cualquier cambio a una única acción.</p></div>
+  <div class="metrics">
+   <div class="metric"><b>Interacción</b><span>Uso del material, interacción y feedback de delegados.</span></div>
+   <div class="metric"><b>Calidad de los aprendizajes</b><span>Preguntas recurrentes, comprensión del mensaje y utilidad percibida.</span></div>
+   <div class="metric"><b>Contexto de negocio</b><span>Evolución de ventas o cuota por periodo/territorio, si hay datos fiables.</span></div>
+  </div>
+  <p class="disclaimer">Nota de rigor: este documento es un ejercicio independiente de preparación de entrevista, no un material promocional ni una recomendación médica. La información del producto se ha tomado de la página pública de Laboratorios Théa España consultada para este ejercicio; debe comprobarse siempre la ficha técnica vigente y los materiales aprobados antes de cualquier uso profesional. Las hipótesis y acciones propuestas son ideas para validar, no conclusiones sobre el mercado.</p>
+ </div>
+</section>
+
+<footer class="footer">
+ <div class="wrap footer-inner">
+  <div><div class="brand"><div class="brandmark">JL</div><div>JAVIER LÓPEZ VERA<small>CIENCIA · ESTRATEGIA · PERSONAS</small></div></div><p>Biomedical Sciences · MSc Pharmaceutical Industry & Biotechnology</p></div>
+  <div><p>Consulta mi portfolio</p><a href="https://javierlopezvera.netlify.app/" target="_blank" rel="noopener">javierlopezvera.netlify.app ↗</a><p style="margin-top:8px">Barcelona, España · 2026</p></div>
+  <a class="backtop" href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">Volver arriba ↑</a>
+ </div>
+</footer>
+</body>
+</html>
